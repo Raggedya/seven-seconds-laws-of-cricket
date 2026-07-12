@@ -1,23 +1,30 @@
 # Seven Seconds: Laws of Cricket
 
-This is the Laws of Cricket edition of Seven Seconds. A player sees an original prompt about cricket laws, decisions, scoring, dismissals, officials or fair play and has seven seconds to name three answers.
+A mobile-first Quick Quiz game based on the Laws of Cricket. Players have seven seconds to answer each question before the bell, then may reveal the accepted answer.
 
-The edition contains 150 unique prompts for players, officials and cricket fans. Research sources and the applicable law-edition note are documented in [`docs/CONTENT_SOURCES.md`](docs/CONTENT_SOURCES.md).
+## Play
 
-This game is a conversation and learning aid, not an official ruling. The MCC Laws and the playing conditions governing the particular competition take priority.
+https://raggedya.github.io/seven-seconds-laws-of-cricket/
 
-## Create a themed edition
+## Edition mode
 
-Each edition changes only:
+This is a **Quick Quiz-only** edition. It opens directly into gameplay and has no game-selection or Mixed Game screen.
 
-1. `theme.json` — title, audience, sharing text, accent colour and asset paths.
-2. `prompts.csv` — exactly 150 reviewed, unique prompts.
-3. `assets/background.png` — an original portrait background designed around the interface safe area.
+## Content
 
-The game engine, interface and audio assets remain unchanged unless an improvement is intended for every edition.
+- `quiz-questions.csv` contains original questions, accepted answers and MCC Law references.
+- `theme.json` defines the title, Quick Quiz mode, background and sharing copy.
+- `assets/background.png` contains Aggits and the title “Laws of Cricket”.
 
-See [`docs/EDITION_WORKFLOW.md`](docs/EDITION_WORKFLOW.md) for production and [`docs/PROMPT_QUALITY.md`](docs/PROMPT_QUALITY.md) for editorial acceptance.
+The questions are designed for entertainment and learning. The current official MCC Laws and applicable competition playing conditions remain authoritative.
 
-## Validate an edition
+## Validation
 
-Run `node scripts/validate-edition.mjs`. It checks configuration, asset paths, prompt count, duplicates and basic prompt form before publication.
+Run:
+
+```text
+node scripts/validate-edition.mjs
+node scripts/test-game.mjs
+```
+
+These checks validate the CSV structure, required answers, duplicate questions, seven-second configuration and no-repeat deck behaviour.

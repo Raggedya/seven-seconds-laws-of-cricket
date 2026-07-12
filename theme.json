@@ -2,14 +2,15 @@
   "id": "laws-of-cricket",
   "title": "Seven Seconds: Laws of Cricket",
   "theme": "Laws of Cricket",
-  "description": "Name three cricket laws, decisions and match situations before seven seconds runs out.",
-  "audience": "Family-friendly, players, officials and cricket fans, ages 10+",
+  "gameMode": "quiz",
+  "description": "A seven-second Quick Quiz based on the Laws of Cricket.",
+  "audience": "Family-friendly; players, officials and cricket fans aged 10+",
   "locale": "en-AU",
-  "promptsFile": "prompts.csv",
+  "quizFile": "quiz-questions.csv",
   "backgroundImage": "assets/background.png",
   "backgroundTitle": "Seven Seconds - Laws of Cricket",
   "brandCharacter": "Aggits",
   "accentColor": "#d9b35f",
   "timerSeconds": 7,
-  "shareText": "How well do you know the Laws of Cricket? Name three before seven seconds runs out!"
+  "shareText": "How well do you know the Laws of Cricket? Answer before seven seconds runs out!"
 }
